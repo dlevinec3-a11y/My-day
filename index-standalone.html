@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>День в балансе</title>
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogItCU0LXQvdGMINCyINCx0LDQu9Cw0L3RgdC1IiwgInNob3J0X25hbWUiOiAi0JTQtdC90YwiLCAiZGVzY3JpcHRpb24iOiAi0JvQuNGH0L3Ri9C5INC/0LvQsNC90LXRgCDQtNC90Y8g0Lgg0L3QtdC00LXQu9GM0L3QsNGPINGB0YLQsNGC0LjRgdGC0LjQutCwINC/0L4g0YHRhNC10YDQsNC8IiwgInN0YXJ0X3VybCI6ICIuIiwgInNjb3BlIjogIi4vIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJvcmllbnRhdGlvbiI6ICJwb3J0cmFpdCIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMxNzExMEQiLCAidGhlbWVfY29sb3IiOiAiIzE3MTEwRCIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUxRQUFBQzBDQVlBQUFBOXpRWXlBQUFFeWtsRVFWUjRuTzNjd1hFVFFSQ0Y0VFozSDN4eUdpUkFrUVI1RUFKRkNPUkJFaFFKa0pFNUdHRmIxa283czlNejNhLy8veXpOUHBXKzJ0SmhTM2VQRC9kUFJpVFNoOVVEaUVZR2FKSUswQ1FWb0VrcVFKTlVnQ2FwQUUxU0FacWtBalJKQldpU0N0QWtGYUJKS2tDVFZJQW1xUUJOVWdHYXBBSTBTUVZva2dyUUpCV2dTU3BBazFTQUpxa0FUVklCbXFRQ05Fa0ZhSklLMENRVm9Fa3FRSk5VZ0NhcEFFMVNBWnFrQWpSSkJXaVNDdEFrRmFBbjlldkhwOVVUU2dUb0NaMHdnOW8vUUR0M2poalV2Z0hhc1MyOG9QWUwwRTdkUWd0cW53RHQwRjZzb0I0Zm9BZlhpaFRVWXdQMHdIcHhnbnBjZ0I3VVVaU2dIaE9nQnpRS0k2aVBCK2lEalVZSTZtTUIra0JlK0VEZEg2QTc4MFlINnI0QTNkRXNiS0J1RDlDTnpVWUc2cllBM2RBcVhLRGVINkIzdGhyVjZ1dG5DZEE3aW9JcHlvN0lBZnBHMFJCRjJ4TXRRRjhwS3A2b3V5SUU2STJpbzRtK2IxV0F2bEFXTEZsMnpnelFaMlZEa20ydmQ0QitWVlljV1hkN0JPaC9lYVA0OHUyUDYvbWdmZzdRTmc4enFQMHJEM3IyblJuVXZwVUd2ZXBuQnFqOUtndDY5VzltVVB0VUV2UnF6SzJ2NjYwaTZuS2dvMkR1ZlgxcjFWQ1hBaDBOODlIMzdhMFM2aktnbzJJZTlmNWJWVUZkQW5SMHpLUFAyYW9DYW5uUVdUQjduWGVlT21wcDBOa3dlNTk3U2htMUxPaXNtR2VkcjRwYUVuUjJ6TE91bzRoYURyUUs1bG5YVTBNdEJWb044NnlVVU11QVZzWTg0OW9xcUNWQUsyT2V1VUVCZFhyUUZUQ2ZBdlh0VW9PdWhQa1VxSytYRm5SRnpLZEF2VjFLMEpVeG53TDE1ZEtCQnZOTG9INWZLdEJnZmgrbzM1WUdOSmkzQS9WTEtVQ0QrWGFnZmk0OGFERHZEOVRCUVlPNXZlcW93NElHYzMrVlVZY0VEZWJqVlVVZERqU1l4MVVSZFRqUW43LytkajMvNS9lUHJ1ZEhhc1puOWY2K1dnc0gyZ3pVSTZxSTJTd29hRE5RSDZrcVpyUEFvTTFBM1ZObHpHYkJRWnVCdXFYcW1NMFNnRFlEOVo3QS9Gd0swR2FndmhhWVgwb0QyZ3pVbHdMejIxS0JOZ1AxNjhEOHZuU2d6VUJ0QnVhdFVvSTJxNDBhek51bEJXMVdFeldZcjVjYXRGa3QxR0MrWFhyUVpqVlFnM2xmZDQ4UDkwK3JSNHhxeHFPTUt4NC9CZlArSk83UXAyWjhLYlB2MW1CdVN3cTBtUlpxTUxjbkI5cE1BeldZKzVJRWJaWWJOWmo3a3dWdGxoTTFtSThsRGRvc0Yyb3dIMDhldEZrTzFHQWVVd25RWnJGUmczbGNaVUNieFVRTjVyR1ZBbTBXQ3pXWXgxY090RmtNMUdEMnFTUm9zN1dvd2V4WFdkQm1hMUNEMmJmU29NM21vZ2F6ZjFLUGp4NHAycjlvOWxRZHN4bDM2UDlseDVCOS82Z0EvYXFzS0xMdTlnalFaMlhEa1cydmQ0QytVQllrV1hiT0ROQWJSY2NTZmQrcUFIMmxxR2lpN29vUW9HOFVEVSswUGRFQzlJNmlJSXF5STNLQTN0bHFUS3V2bnlWQU43UUtGWmozQitqR1p1TUNjMXVBN21nV01qQzNCK2pPdkxHQnVTOUFIOGdMSFpqN0EvVEJSdU1EODdFQVBhQlJDTUY4UEVBUDZpaEdNSThKMEFQclJRbm1jUUY2Y0swNHdUdzJRRHUwRnltWXh3ZG9wMjVoQmJOUGdIWnNDeTJZL1FLMGMrZDR3ZXdib0NkMFFneG0vL2lqR1pLS096UkpCV2lTQ3RBa0ZhQkpLa0NUVklBbXFRQk5VZ0dhcEFJMFNRVm9rZ3JRSkJXZ1NTcEFrMVNBSnFrQVRWSUJtcVFDTkVrRmFKSUswQ1FWb0VrcVFKTlVnQ2FwQUUxU0FacWtBalJKQldpU0N0QWtGYUJKS2tDVFZJQW1xUUJOVWdHYXBBSTBTUVZva3VvdmFXZjltL3pWZVlZQUFBQUFTVVZPUks1Q1lJST0iLCAic2l6ZXMiOiAiMTgweDE4MCIsICJ0eXBlIjogImltYWdlL3BuZyJ9LCB7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQWdBQUFBSUFDQVlBQUFEMGVOVDZBQUFUSFVsRVFWUjRuTzNjelpFZHh4R0YwWUgyV0dBRk4rUUFRMDdRRDVuQWtBbjBRMDR3NUFBOWdoYmdFSGlUUGZQK3VydXE4cDZ6WjZCZmQxWG1GN1BncDY5ZlBuOTdBUUNpL0dQMEF3QUE1eE1BQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBUTdJL2ZmeG45Q01BZ0FnQkN2UzUvRVFDWkJBQUVlcnYwUlFEa0VRQVE1cjFsTHdJZ2l3Q0FJTmVXdkFpQUhBSUFRdHk2M0VVQVpCQUFFT0RlcFM0Q29EOEJBTTA5dXN4RkFQUW1BS0N4WjVlNENJQytCQUEwdGRmeUZnSFFrd0NBaHZaZTJpSUEraEVBME14Unkxb0VRQzhDQUJvNWVrbUxBT2hEQUVBVFp5MW5FUUE5Q0FCbzRPeWxMQUpnZlFJQUZqZHFHWXNBV0pzQWdJV05Yc0tqLzMzZ2NRSUFGalhMOHAzbE9ZRDdDQUJZMEd4TGQ3Ym5BYTRUQUxDWVdaZnRyTThGYkJNQXNKRFpsK3pzendmOElBQmdFYXNzMTFXZUU5SUpBRmpBYWt0MXRlZUZSQUlBSnJmcU1sMzF1U0dGQUlDSnJiNUVWMzkrNkV3QXdLUzZMTTh1dndPNkVRQXdvVzVMczl2dmdRNEVBRXltNjdMcytydGdWUUlBSnRKOVNYYi9mYkFTQVFDVFNGbU9LYjhUWmljQVlBSnBTekh0OThLTUJBQU1scm9NVTM4M3pFSUF3RURwU3pEOTk4TklBZ0FHc2Z5Kzh4NWdEQUVBQTFoNmw3d1BPSjhBZ0pOWmR0dThGemlYQUlBVFdYSWY4MzdnUEFJQVRtSzUzY1o3Z25NSUFEaUJwWFlmN3d1T0p3RGdZSmJaWTd3M09KWUFnQU5aWXMveC91QTRBZ0FPWW5udHczdUVZd2dBT0lDbHRTL3ZFL1luQUdCbmx0VXh2RmZZbHdDQUhWbFN4L0orWVQ4Q0FIWmlPWjNEZTRaOUNBRFlnYVYwTHU4Ym5pY0E0RW1XMFJqZU96eEhBTUFUTEtHeHZIOTRuQUNBQjFrK2MvQWQ0REVDQUI1ZzZjekY5NEQ3Q1FDNGsyVXpKOThGN2lNQTRBNld6Tng4SDdpZEFJQWJXUzVyOEozZ05nSUFibUNwck1YM2d1c0VBRnhobWF6SmQ0T1BDUUQ0Z0NXeU50OFAzaWNBNEIyV1J3KytJMndUQUxEQjB1akY5NFJLQU1BYmxrVlB2aXRjRWdEd0UwdWlOOThYZmhBQThCZkxJWVB2RE44SkFIaXhGTkw0M2lBQXdESUk1YnVUVGdBUXpSTEk1dnVUVEFBUXkvRG41Y1U1SUpjQUlKS2h6OCtjQnhJSkFPSVk5bXh4TGtnakFJaGl5UE1SNTRNa0FvQVlobnYxNjI5L2puNkU2VGducEJBQVJERFVxOWZsTHdJcTU0VUVBb0QyRFBQcTdkSVhBWlZ6UTNjQ2dOWU04ZXE5WlM4Q0t1ZUh6Z1FBYlJuZTFiVWxMd0lxNTRpdUJBQXRHZHJWcmN0ZEJGVE9FeDBKQU5veHJLdDdsN29JcUp3cnVoRUF0R0pJVjQ4dWN4RlFPVjkwSWdCb3czQ3VubDNpSWdENkVnQzBZUGxYZXkxdkVYREpXYU1MQWNEeURPUnE3NlV0QWk0NWMzUWdBRmlhUVZ3ZHRheEZ3Q1ZuajlVSkFKWmxBRmRITDJrUmNNa1paR1VDZ0NVWnZOVlp5MWtFWEhJV1daVUFZRGtHYm5YMlVoWUJsNXhKVmlRQVdJcEJXNDFheGlMZ2tyUEphZ1FBeXpCZ3E5RkxlUFMvUHh0bmxKVUlBSlpnc0ZhekxOOVpubU1XemlxckVBQk16MEN0Wmx1NnN6M1BhTTRzS3hBQVRNMGdyV1pkdHJNKzF5ak9Mck1UQUV6TEFLMW1YN0t6UDkvWm5HRm1KZ0NZa3NGWnJiSmNWM25Pc3pqTHpFb0FNQjBEczFwdHFhNzJ2RWR6cHBtUkFHQXFCbVcxNmpKZDlibVA0bXd6R3dIQU5BeklhdlVsdXZyejc4MFpaeVlDZ0NrWWpGV1g1ZG5sZCt6RldXY1dBb0RoRE1TcTI5THM5bnVlNWN3ekF3SEFVQVpoMVhWWmR2MWRqM0wyR1UwQU1Jd0JXSFZma3QxLzM3M2NBVVlTQUF4aDhGVXB5ekhsZDk3S1hXQVVBY0RwREx3cWJTbW0vZDVyM0FsR0VBQ2N5cUNyVXBkaDZ1OStqN3ZCMlFRQXB6SGdxdlFsbVA3NzMzSkhPSk1BNEJRR1cyWDVmZWM5WEhKWE9Jc0E0SEFHV21YcFhmSStMcmt6bkVFQWNDaURyTExzdG5rdmw5d2RqaVlBT0l3QlZsbHlIL04rTHJsREhFa0FjQWlEcTdMY2J1TTlYWEtYT0lvQVlIY0dWbVdwM2NmN3V1Uk9jUVFCd0s0TXFzb3llNHozZHNuZFltOENnTjBZVUpVbDloenY3NUk3eHA0RUFMc3dtQ3JMYXgvZTR5VjNqYjBJQUo1bUlGV1cxcjY4ejB2dUhIc1FBRHpGSUtvc0s4N2c3dkVzQWNERERLREs4aitPZDF1NWd6eERBUEFRZzZleW9JN25IVmZ1SW84U0FOek53S2tzcHZONDE1VTd5U01FQUhjeGFDb0w2WHplZWVWdWNpOEJ3TTBNbU1vaUdzZTdyOXhSN2lFQXVJbkJVbGxBNC9rR2xidktyUVFBVnhrb2xjVXpEOStpY21lNWhRRGdRd1pKWmVITXh6ZXAzRjJ1RVFDOHl3Q3BMSnA1K1RhVk84eEhCQUNiREk3S2dwbWZiMVM1eTd4SEFGQVlHSlhGc2c3ZnFuS24yU0lBdUdCUVZCYktlbnl6eXQzbUxRSEEzd3lJeWlKWmwyOVh1ZVA4VEFEdzh2SmlNR3l4UU5ibkcxYnVPcThFQUFiQ0JvdWpEOSt5Y3VkNWVSRUE4UXlDeXNMb3h6ZXQzSDBFUURBRG9MSW8rdkp0S3pNZ213QUk1ZUpYRmtSL3ZuRmxGdVFTQUlGYytNcGl5T0ZiVjJaQ0pnRVF4a1d2TElROHZubGxOdVFSQUVGYzhNb2l5T1hiVjJaRUZnRVF3c1d1TEFDY2djcXN5Q0VBQXJqUWxjSFBLMmVoTWpNeUNJRG1YT1RLd09jdFo2SXlPL29UQUkyNXdKVkJ6M3VjamNvTTZVMEFOT1hpVmdZODF6Z2psVm5TbHdCb3lJV3RESFp1NWF4VVprcFBBcUFaRjdVeTBMbVhNMU9aTGYwSWdFWmMwTW9nNTFIT1RtWEc5Q0lBbW5BeEt3T2NaemxEbFZuVGh3Qm93SVdzREc3MjRpeFZaazRQQW1CeExtSmxZTE0zWjZveWU5WW5BQmJtQWxZR05VZHh0aW96YUcwQ1lGRXVYbVZBY3pSbnJES0wxaVVBRnVUQ1ZRWXpaM0hXS2pOcFRRSmdNUzVhWlNCek5tZXVNcHZXSXdBVzRvSlZCakdqT0h1VkdiVVdBYkFJRjZzeWdCbk5HYXpNcW5VSWdBVzRVSlhCeXl5Y3hjck1Xb01BbUp5TFZCbTR6TWFack15dStRbUFpYmxBbFVITHJKek55Z3libXdDWWxJdFRHYkRNemhtdHpMSjVDWUJKL2V2Zi94djlDTlA1NzMvK09mb1I0RVBPYUdXV3pVc0FUTXpGcVF4WVp1VnNWbWJZM0FUQTVGeWd5cUJsTnM1a1pYYk5Ud0Fzd0VXcURGeG00U3hXWnRZYUJNQWlYS2pLNEdVMFo3QXlxOVloQUJiaVlsVUdNS000ZTVVWnRSWUJzQmdYckRLSU9ac3pWNWxONnhFQUMzTFJLZ09ac3pocmxabTBKZ0d3S0JldU1wZzVtak5XbVVYckVnQUxjL0VxQTVxak9GdVZHYlEyQWJBNEY3QXlxTm1iTTFXWlBlc1RBQTI0aUpXQnpWNmNwY3JNNlVFQU5PRkNWZ1kzejNLR0tyT21Ed0hRaUl0WkdlQTh5dG1wekpoZUJFQXpMbWhsa0hNdlo2WXlXL29SQUEyNXFKV0J6cTJjbGNwTTZVa0FOT1hDVmdZNzF6Z2psVm5TbHdCb3pNV3RESGplNDJ4VVpraHZBcUE1RjdneTZIbkxtYWpNanY0RVFBQVh1VEx3ZWVVc1ZHWkdCZ0VRd29XdURINmNnY3FzeUNFQWdyallsUVdReTdldnpJZ3NBaUNNQzE1WkJIbDg4OHBzeUNNQUFybm9sWVdRdzdldXpJUk1BaUNVQzE5WkRQMzV4cFZaa0VzQUJIUHhLd3VpTDkrMk1nT3lDWUJ3QmtCbFVmVGptMWJ1UGdJQWcyQ0RoZEdIYjFtNTg3eThDQUQrWWlCVUZzZjZmTVBLWGVlVkFPQnZCa05sZ2F6THQ2dmNjWDRtQUxoZ1FGUVd5WHA4czhyZDVpMEJRR0ZRVkJiS09ueXJ5cDFtaXdCZ2s0RlJXU3p6ODQwcWQ1bjNDQURlWlhCVUZzeThmSnZLSGVZakFvQVBHU0NWUlRNZjM2UnlkN2xHQUhDVlFWSlpPUFB3TFNwM2xsc0lBRzVpb0ZRV3ozaStRZVd1Y2lzQndNME1sc29DR3NlN3I5eFI3aUVBdUlzQlUxbEU1L1BPSzNlVGV3a0E3bWJRVkJiU2VienJ5cDNrRVFLQWh4ZzRsY1YwUE8rNGNoZDUxS2V2WHo1L0cvMFFyT3VQMzM4Wi9RaFQrdlczUDBjL1FqdVdmMlg1OHd4L0FlQXBCdEEyeTJwZjNtZmw3dkVzQWNEVERLSnRsdFkrdk1mS25XTVBBb0JkR0VqYkxLL25lSCtWdThaZUJBQzdNWmkyV1dLUDhkNHFkNHc5Q1FCMlpVQnRzOHp1NDMxVjdoWjdFd0RzenFEYVpxbmR4bnVxM0NtT0lBQTRoSUcxelhMN21QZFR1VXNjUlFCd0dJTnJteVczelh1cDNDR09KQUE0bEFHMnpiSzc1SDFVN2c1SEV3QWN6aURiWnVsOTV6MVU3Z3huRUFDY3drRGJscjc4MG4vL0ZuZUZzd2dBVG1Pd2JVdGRncW0vK3lQdUNHY1NBSnpLZ051V3RnelRmdTh0M0EzT0pnQTRuVUczTFdVcHB2ek9lN2dUakNBQUdNTEEyOVo5T1hiL2ZZOXdGeGhGQURDTXdiZXQ2NUxzK3J1ZTRRNHdrZ0JnS0FOd1c3ZGwyZTMzN01IWlp6UUJ3SEFHNGJZdVM3UEw3OWlUTTg4TUJBQlRNQkMzcmI0OFYzLytJempyekVJQU1BMkRjZHVxUzNUVjV6NlNNODVNQkFCVE1TQzNyYlpNVjN2ZU16amJ6RVlBTUIyRGN0c3FTM1dWNXp5VE04Mk1CQUJUTWpDM3piNWNaMysrRVp4bFppVUFtSmJCdVczV0pUdnJjNDNrRERNekFjRFVETkJ0c3kzYjJaNW5CczR1c3hNQVRNOGczVGJMMHAzbE9XYml6TElDQWNBU0ROUnRvNWZ2Nkg5L1JzNHFxeEFBTE1OZzNUWnFDVnYrbFRQS1NnUUFTekZndDUyOWpDMy95dGxrTlFLQTVSaTAyODVheXBaLzVVeXlJZ0hBa2d6Y2JVY3ZaOHUvY2haWmxRQmdXUWJ2dHFPV3RPVmZPWU9zVEFDd05BTjQyOTdMMnZLdm5EMVdKd0JZbmtHOGJhK2xiZmxYemh3ZGZQcjY1Zk8zMFE4QmUvbmo5MTlHUDhKMGZ2M3R6NGYvVzh1L3N2enB3bDhBYU1Wd3JoNWQ0cFovNVh6UmlRQ2dIVU82dW5lWlcvNlZjMFUzQW9DV0RPdnExcVZ1K1ZmT0V4MEpBTm95dEt0cnk5M3lyNXdqdWhJQXRHWjRWKzh0ZWN1L2NuN29UQURRbmlGZXZWMzJsbi9sM05DZEFDQ0NZVjY5TG4zTHYzSmVTT0QvQTBBVS81OEFyckg4U2VFdkFFUXgzUG1JODBFU0FVQWNRNTR0emdWcEJBQ1JESHQrNWp5UVNBQVF5OURuNWNVNUlKY0FJSnJobjgzM0o1a0FJSjRsa01sM0o1MEFnQmZMSUkzdkRRSUEvbVlwWlBDZDRUc0JBRCt4SEhyemZlRUhBUUJ2V0JJOSthNXdTUURBQnN1aUY5OFRLZ0VBNzdBMGV2QWRZWnNBZ0E5WUhtdnovZUI5QWdDdXNFVFc1THZCeHdRQTNNQXlXWXZ2QmRjSkFMaVJwYklHM3dsdUl3RGdEcGJMM0h3ZnVKMEFnRHRaTW5QeVhlQStBZ0FlWU5uTXhmZUErd2tBZUpDbE13ZmZBUjRqQU9BSmxzOVkzajg4VGdEQWt5eWhNYngzZUk0QWdCMVlSdWZ5dnVGNUFnQjJZaW1kdzN1R2ZRZ0EySkhsZEN6dkYvWWpBR0JubHRReHZGZllsd0NBQTFoVysvSStZWDhDQUE1aWFlM0RlNFJqQ0FBNGtPWDFITzhQamlNQTRHQ1cyR084TnppV0FJQVRXR2IzOGI3Z2VBSUFUbUtwM2NaN2duTUlBRGlSNWZZeDd3Zk9Jd0RnWkpiY051OEZ6aVVBWUFETDdwTDNBZWNUQURDSXBmZWQ5d0JqQ0FBWUtIMzVwZjkrR0VrQXdHQ3BTekQxZDhNc0JBQk1JRzBacHYxZW1KRUFnRW1rTE1XVTN3bXpFd0F3a2U3THNmdnZnNVVJQUpoTTF5WFo5WGZCcWdRQVRLamJzdXoyZTZBREFRQ1Q2ckkwdS93TzZFWUF3TVJXWDU2clB6OTBKZ0JnY3FzdTBWV2ZHMUlJQUZqQWFzdDB0ZWVGUkFJQUZySEtVbDNsT1NHZEFJQ0Z6TDVjWjM4KzRBY0JBSXVaZGNuTytsekFOZ0VBQzVwdDJjNzJQTUIxQWdBV05jdlNuZVU1Z1BzSUFGalk2T1U3K3Q4SEhpY0FZSEdqbHJEbEQyc1RBTkRBMmN2WThvZjFDUUJvNHF5bGJQbEREd0lBR2psNk9WdiswSWNBZ0dhT1d0S1dQL1FpQUtDaHZaZTE1US85Q0FCb2FxK2xiZmxEVHdJQUdudDJlVnYrMEpjQWdPWWVYZUtXUC9RbUFDREF2Y3ZjOG9mK0JBQ0V1SFdwVy82UVFRQkFrR3ZMM2ZLSEhBSUF3cnkzNUMxL3lDSUFJTkRiWlcvNVF4NEJBS0ZlbDc3bEQ1aytmZjN5K2R2b2h3QUF6dVV2QUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCRG8veEFDbjVXTlhOdHpBQUFBQUVsRlRrU3VRbUNDIiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkgbWFza2FibGUifV19">
+<meta name="theme-color" content="#17110D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="День">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAEyklEQVR4nO3cwXETQRCF4TZ3H3xyGiRAkQR5EAJFCORBEhQJkJE5GGFb1ko7s9Mz3a///yzNPpW+2tJhS3ePD/dPRiTSh9UDiEYGaJIK0CQVoEkqQJNUgCapAE1SAZqkAjRJBWiSCtAkFaBJKkCTVIAmqQBNUgGapAI0SQVokgrQJBWgSSpAk1SAJqkATVIBmqQCNEkFaJIK0CQVoEkqQJNUgCapAE1SAZqkAjRJBWiSCtAkFaAn9evHp9UTSgToCZ0wg9o/QDt3jhjUvgHasS28oPYL0E7dQgtqnwDt0F6soB4foAfXihTUYwP0wHpxgnpcgB7UUZSgHhOgBzQKI6iPB+iDjUYI6mMB+kBe+EDdH6A780YH6r4A3dEsbKBuD9CNzUYG6rYA3dAqXKDeH6B3thrV6utnCdA7ioIpyo7IAfpG0RBF2xMtQF8pKp6ouyIE6I2io4m+b1WAvlAWLFl2zgzQZ2VDkm2vd4B+VVYcWXd7BOh/eaP48u2P6/mgfg7QNg8zqP0rD3r2nRnUvpUGvepnBqj9Kgt69W9mUPtUEvRqzK2v660i6nKgo2DufX1r1VCXAh0N89H37a0S6jKgo2Ie9f5bVUFdAnR0zKPP2aoCannQWTB7nXeeOmpp0Nkwe597Shm1LOismGedr4paEnR2zLOuo4haDrQK5lnXU0MtBVoN86yUUMuAVsY849oqqCVAK2OeuUEBdXrQFTCfAvXtUoOuhPkUqK+XFnRFzKdAvV1K0JUxnwL15dKBBvNLoH5fKtBgfh+o35YGNJi3A/VLKUCD+Xagfi48aDDvD9TBQYO5veqow4IGc3+VUYcEDebjVUUdDjSYx1URdTjQn7/+dj3/5/ePrudHasZn9f6+WgsH2gzUI6qI2SwoaDNQH6kqZrPAoM1A3VNlzGbBQZuBuqXqmM0SgDYD9Z7A/FwK0GagvhaYX0oD2gzUlwLz21KBNgP168D8vnSgzUBtBuatUoI2q40azNulBW1WEzWYr5catFkt1GC+XXrQZjVQg3lfd48P90+rR4xqxqOMKx4/BfP+JO7Qp2Z8KbPv1mBuSwq0mRZqMLcnB9pMAzWY+5IEbZYbNZj7kwVtlhM1mI8lDdosF2owH08etFkO1GAeUwnQZrFRg3lcZUCbxUQN5rGVAm0WCzWYx1cOtFkM1GD2qSRos7WowexXWdBma1CD2bfSoM3mogazf1KPjx4p2r9o9lQdsxl36P9lx5B9/6gA/aqsKLLu9gjQZ2XDkW2vd4C+UBYkWXbODNAbRccSfd+qAH2lqGii7ooQoG8UDU+0PdEC9I6iIIqyI3KA3tlqTKuvnyVAN7QKFZj3B+jGZuMCc1uA7mgWMjC3B+jOvLGBuS9AH8gLHZj7A/TBRuMD87EAPaBRCMF8PEAP6ihGMI8J0APrRQnmcQF6cK04wTw2QDu0FymYxwdop25hBbNPgHZsCy2Y/QK0c+d4wewboCd0Qgxm//ijGZKKOzRJBWiSCtAkFaBJKkCTVIAmqQBNUgGapAI0SQVokgrQJBWgSSpAk1SAJqkATVIBmqQCNEkFaJIK0CQVoEkqQJNUgCapAE1SAZqkAjRJBWiSCtAkFaBJKkCTVIAmqQBNUgGapAI0SQVokuovaWf9m/zVeYYAAAAASUVORK5CYII=">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAEyklEQVR4nO3cwXETQRCF4TZ3H3xyGiRAkQR5EAJFCORBEhQJkJE5GGFb1ko7s9Mz3a///yzNPpW+2tJhS3ePD/dPRiTSh9UDiEYGaJIK0CQVoEkqQJNUgCapAE1SAZqkAjRJBWiSCtAkFaBJKkCTVIAmqQBNUgGapAI0SQVokgrQJBWgSSpAk1SAJqkATVIBmqQCNEkFaJIK0CQVoEkqQJNUgCapAE1SAZqkAjRJBWiSCtAkFaAn9evHp9UTSgToCZ0wg9o/QDt3jhjUvgHasS28oPYL0E7dQgtqnwDt0F6soB4foAfXihTUYwP0wHpxgnpcgB7UUZSgHhOgBzQKI6iPB+iDjUYI6mMB+kBe+EDdH6A780YH6r4A3dEsbKBuD9CNzUYG6rYA3dAqXKDeH6B3thrV6utnCdA7ioIpyo7IAfpG0RBF2xMtQF8pKp6ouyIE6I2io4m+b1WAvlAWLFl2zgzQZ2VDkm2vd4B+VVYcWXd7BOh/eaP48u2P6/mgfg7QNg8zqP0rD3r2nRnUvpUGvepnBqj9Kgt69W9mUPtUEvRqzK2v660i6nKgo2DufX1r1VCXAh0N89H37a0S6jKgo2Ie9f5bVUFdAnR0zKPP2aoCannQWTB7nXeeOmpp0Nkwe597Shm1LOismGedr4paEnR2zLOuo4haDrQK5lnXU0MtBVoN86yUUMuAVsY849oqqCVAK2OeuUEBdXrQFTCfAvXtUoOuhPkUqK+XFnRFzKdAvV1K0JUxnwL15dKBBvNLoH5fKtBgfh+o35YGNJi3A/VLKUCD+Xagfi48aDDvD9TBQYO5veqow4IGc3+VUYcEDebjVUUdDjSYx1URdTjQn7/+dj3/5/ePrudHasZn9f6+WgsH2gzUI6qI2SwoaDNQH6kqZrPAoM1A3VNlzGbBQZuBuqXqmM0SgDYD9Z7A/FwK0GagvhaYX0oD2gzUlwLz21KBNgP168D8vnSgzUBtBuatUoI2q40azNulBW1WEzWYr5catFkt1GC+XXrQZjVQg3lfd48P90+rR4xqxqOMKx4/BfP+JO7Qp2Z8KbPv1mBuSwq0mRZqMLcnB9pMAzWY+5IEbZYbNZj7kwVtlhM1mI8lDdosF2owH08etFkO1GAeUwnQZrFRg3lcZUCbxUQN5rGVAm0WCzWYx1cOtFkM1GD2qSRos7WowexXWdBma1CD2bfSoM3mogazf1KPjx4p2r9o9lQdsxl36P9lx5B9/6gA/aqsKLLu9gjQZ2XDkW2vd4C+UBYkWXbODNAbRccSfd+qAH2lqGii7ooQoG8UDU+0PdEC9I6iIIqyI3KA3tlqTKuvnyVAN7QKFZj3B+jGZuMCc1uA7mgWMjC3B+jOvLGBuS9AH8gLHZj7A/TBRuMD87EAPaBRCMF8PEAP6ihGMI8J0APrRQnmcQF6cK04wTw2QDu0FymYxwdop25hBbNPgHZsCy2Y/QK0c+d4wewboCd0Qgxm//ijGZKKOzRJBWiSCtAkFaBJKkCTVIAmqQBNUgGapAI0SQVokgrQJBWgSSpAk1SAJqkATVIBmqQCNEkFaJIK0CQVoEkqQJNUgCapAE1SAZqkAjRJBWiSCtAkFaBJKkCTVIAmqQBNUgGapAI0SQVokuovaWf9m/zVeYYAAAAASUVORK5CYII=">
+<style>
+  :root{
+    --bg:#17110D; --surface:#221913; --surface2:#2C211A; --border:#3A2C22;
+    --text:#ECE0D4; --muted:#A8927F; --faint:#6F5B4C; --gold:#D8A24A;
+    --sage:#8FA07A; --terra:#C97E54; --rose:#C98A8A; --live:#E0B25E;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--text);
+    font-family:system-ui,-apple-system,sans-serif;-webkit-tap-highlight-color:transparent}
+  .shell{max-width:560px;margin:0 auto;padding:18px 14px calc(40px + env(safe-area-inset-bottom))}
+  .brand{display:flex;align-items:center;gap:9px;font-family:Georgia,serif;font-size:21px;letter-spacing:.3px}
+  .diamond{color:var(--gold);font-size:15px}
+
+  .tabs{display:flex;gap:7px;margin:14px 0 12px}
+  .tab{flex:1;padding:10px;border-radius:10px;border:1px solid var(--border);
+    background:var(--surface);color:var(--muted);font-size:14px;cursor:pointer;font-family:Georgia,serif}
+  .tab.on{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+
+  .datebar{display:flex;align-items:center;gap:6px;margin-bottom:14px}
+  .nav{width:38px;height:38px;border-radius:10px;border:1px solid var(--border);
+    background:var(--surface);color:var(--muted);font-size:20px;cursor:pointer}
+  .date{flex:1;height:38px;border-radius:10px;border:1px solid var(--border);
+    background:var(--surface);color:var(--text);font-size:15px;font-family:Georgia,serif;cursor:pointer}
+
+  .types{display:flex;gap:7px;margin-bottom:16px}
+  .type{flex:1;padding:9px 4px;border-radius:9px;border:1px solid var(--border);
+    background:var(--surface);color:var(--muted);font-size:12.5px;cursor:pointer}
+  .type.on{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:15px 14px;margin-bottom:13px}
+  .chead{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+  .chead h2{margin:0;font-family:Georgia,serif;font-weight:400;font-size:16px;letter-spacing:.3px}
+  .count{font-size:13px;color:var(--gold);font-variant-numeric:tabular-nums}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{display:inline-flex;align-items:center;padding:8px 11px;border-radius:20px;
+    border:1px solid var(--border);background:var(--bg);color:var(--muted);font-size:13px;cursor:pointer}
+  .chip.on{border-color:var(--gold);color:var(--text);background:var(--surface2)}
+  .chip .mk{margin-right:7px;color:var(--faint)}
+  .chip.on .mk{color:var(--gold)}
+  .eo{color:var(--faint);font-size:11px;margin-left:4px}
+
+  ul.line{list-style:none;margin:0;padding:0}
+  .block{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-top:1px solid var(--border)}
+  .block:first-child{border-top:none}
+  .block.done{opacity:.5}
+  .check{background:none;border:none;font-size:18px;line-height:1.3;cursor:pointer;padding:0;width:20px;flex:none;color:var(--faint)}
+  .block.done .check{color:var(--gold)}
+  .time{background:none;border:none;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;
+    width:46px;flex:none;text-align:left;cursor:pointer;padding:2px 0}
+  .time-edit{width:52px;flex:none;background:var(--bg);border:1px solid var(--gold);border-radius:6px;
+    color:var(--text);font-size:13px;padding:2px 5px}
+  .body{display:flex;flex-direction:column;gap:5px;flex:1}
+  .label{font-size:14px;line-height:1.35}
+  .block.done .label{text-decoration:line-through}
+  .tag{align-self:flex-start;font-size:10.5px;padding:1px 7px;border-radius:6px;border:1px solid;letter-spacing:.4px}
+
+  .moods{display:flex;gap:7px;flex-wrap:wrap}
+  .mood{padding:8px 14px;border-radius:9px;border:1px solid var(--border);background:var(--bg);color:var(--muted);font-size:13px;cursor:pointer}
+  .mood.on{background:var(--surface2);border-color:var(--gold);color:var(--text)}
+
+  textarea{width:100%;min-height:70px;resize:vertical;background:var(--bg);border:1px solid var(--border);
+    border-radius:10px;color:var(--text);font-size:14px;padding:10px;font-family:inherit}
+  textarea::placeholder{color:var(--faint)}
+
+  /* неделя */
+  .wkrange{color:var(--muted);font-size:13px;margin:-4px 0 14px}
+  .stat{margin:11px 0}
+  .stat .row{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:5px}
+  .stat .row .n{color:var(--gold);font-variant-numeric:tabular-nums}
+  .bar{height:8px;border-radius:6px;background:var(--bg);overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--gold);border-radius:6px}
+  .bar i.low{background:var(--terra)}
+  .summary{display:flex;gap:9px;margin-bottom:6px}
+  .summary .box{flex:1;background:var(--bg);border:1px solid var(--border);border-radius:11px;padding:11px;text-align:center}
+  .summary .big{font-family:Georgia,serif;font-size:22px;color:var(--gold)}
+  .summary .cap{font-size:11.5px;color:var(--muted);margin-top:3px}
+
+  .foot{color:var(--faint);font-size:12.5px;line-height:1.5;margin:18px 4px 0}
+  button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="shell" id="app"></div>
+
+<script>
+/* ── модель ── */
+var TAGS={ "Тело":"var(--sage)","Работа":"var(--gold)","Ребёнок":"var(--terra)","Себя":"var(--rose)","Быт":"var(--muted)","Эфир":"var(--live)" };
+var CHIPS=[
+ {id:"water",label:"Вола с утра",t:"Вода с утра"},
+ {id:"sport",label:"Спорт 40"},
+ {id:"eng",label:"Английский 30"},
+ {id:"read",label:"Чтение 30"},
+ {id:"social",label:"Соцсети ≤30"},
+ {id:"silence",label:"Тишина 30"},
+ {id:"walk",label:"Прогулка/купание",eo:true}
+];
+CHIPS[0].label="Вода с утра";
+var TYPES=["Будний","Четверг","Суббота","Воскресенье"];
+var MOODS=["пусто","тяжело","норм","легко","хорошо"];
+var WD=["вс","пн","вт","ср","чт","пт","сб"];
+var MONTHS=["янв","фев","мар","апр","мая","июня","июля","авг","сен","окт","ноя","дек"];
+
+var TEMPLATES={
+ "Будний":[
+  ["wake","8:00","Подъём, стакан воды, утренние процедуры","Тело"],
+  ["sport","8:20","Спорт (40 мин)","Тело"],
+  ["bfast","9:00","Завтрак с ребёнком","Ребёнок"],
+  ["eng","9:30","Английский (30 мин)","Себя"],
+  ["work1","10:00","Работа — фокус-блок (лучший мозг)","Работа"],
+  ["switch","12:30","Переключка с ребёнком","Ребёнок"],
+  ["lunch","13:00","Обед","Быт"],
+  ["social","14:00","Соцсети — 30 мин по таймеру","Себя"],
+  ["work2","14:30","Работа / гибкая зона","Работа"],
+  ["walk","17:00","Прогулка + купание/укладка (через день) / быт","Ребёнок"],
+  ["dinner","18:00","Ужин, ребёнок","Ребёнок"],
+  ["silence","19:00","Тишина без гаджетов (30 мин)","Себя"],
+  ["evening","19:30","Свободный вечер: канал / творчество","Себя"],
+  ["read","21:00","Чтение (30 мин)","Себя"],
+  ["winddown","21:30","Спокойный выход из дня","Себя"],
+  ["sleep","23:30","Отбой","Тело"]
+ ],
+ "Четверг":[
+  ["wake","8:00","Подъём, стакан воды, утренние процедуры","Тело"],
+  ["sport","8:20","Спорт (40 мин)","Тело"],
+  ["bfast","9:00","Завтрак с ребёнком","Ребёнок"],
+  ["eng","9:30","Английский (30 мин)","Себя"],
+  ["work1","10:00","Работа — фокус-блок","Работа"],
+  ["lunch","13:00","Обед","Быт"],
+  ["social","14:00","Соцсети — 30 мин по таймеру","Себя"],
+  ["work2","14:30","Работа / подготовка к эфиру","Работа"],
+  ["silence","17:00","Тишина без гаджетов (30 мин)","Себя"],
+  ["dinner","17:45","Ужин, ребёнок","Ребёнок"],
+  ["live","19:00","Эфир нейроклуба","Эфир"],
+  ["after","20:30","Лёгкий вечер, не грузить","Себя"],
+  ["read","21:00","Чтение (30 мин)","Себя"],
+  ["winddown","21:30","Спокойный выход из дня","Себя"],
+  ["sleep","23:30","Отбой","Тело"]
+ ],
+ "Суббота":[
+  ["wake","8:00","Подъём, стакан воды, утренние процедуры","Тело"],
+  ["sport","8:20","Спорт (40 мин)","Тело"],
+  ["bfast","9:00","Завтрак с ребёнком","Ребёнок"],
+  ["eng","9:30","Английский (30 мин)","Себя"],
+  ["work1","10:00","Работа — только первая половина дня","Работа"],
+  ["lunch","13:00","Обед","Быт"],
+  ["social","14:00","Соцсети — 30 мин по таймеру","Себя"],
+  ["walk","14:30","Прогулка + купание/укладка / отдых","Ребёнок"],
+  ["free","16:00","Свободное время / ребёнок","Себя"],
+  ["dinner","18:00","Ужин","Ребёнок"],
+  ["silence","19:00","Тишина без гаджетов (30 мин)","Себя"],
+  ["evening","19:30","Свободный вечер","Себя"],
+  ["read","21:00","Чтение (30 мин)","Себя"],
+  ["winddown","21:30","Спокойный выход из дня","Себя"],
+  ["sleep","23:30","Отбой","Тело"]
+ ],
+ "Воскресенье":[
+  ["wake","8:00","Подъём, вода, медленное утро","Тело"],
+  ["sport","8:30","Спорт — мягко (40 мин)","Тело"],
+  ["bfast","9:15","Завтрак, без спешки","Ребёнок"],
+  ["eng","10:00","Английский (30 мин)","Себя"],
+  ["create","10:30","Свободное время / творчество","Себя"],
+  ["walk","12:00","Прогулка / ребёнок","Ребёнок"],
+  ["lunch","13:00","Обед","Быт"],
+  ["social","14:00","Соцсети — 30 мин по таймеру","Себя"],
+  ["silence","14:30","Тишина / время для себя","Себя"],
+  ["plan","16:00","Планирование недели","Работа"],
+  ["dinner","18:00","Ужин","Ребёнок"],
+  ["evening","19:00","Свободный вечер","Себя"],
+  ["read","21:00","Чтение (30 мин)","Себя"],
+  ["winddown","21:30","Спокойный выход из дня","Себя"],
+  ["sleep","23:30","Отбой","Тело"]
+ ]
+};
+
+/* ── хранилище: localStorage + откат в память ── */
+var mem={};
+var store={
+ get:function(k){ try{var v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return mem[k]||null} },
+ set:function(k,v){ try{localStorage.setItem(k,JSON.stringify(v))}catch(e){mem[k]=v} }
+};
+
+/* ── даты ── */
+function pad(n){return(n<10?"0":"")+n}
+function keyOf(dt){return dt.getFullYear()+"-"+pad(dt.getMonth()+1)+"-"+pad(dt.getDate())}
+function human(dt){return WD[dt.getDay()]+", "+dt.getDate()+" "+MONTHS[dt.getMonth()]}
+function defType(dt){var g=dt.getDay();return g===4?"Четверг":g===6?"Суббота":g===0?"Воскресенье":"Будний"}
+function toMin(t){var m=String(t).match(/(\d{1,2}):(\d{2})/);return m?(+m[1])*60+(+m[2]):0}
+function blank(dt){return{type:defType(dt),times:{},done:{},chips:{},mood:"",notes:""}}
+function loadDay(dt){return store.get("planner:"+keyOf(dt))||blank(dt)}
+function saveDay(dt,d){store.set("planner:"+keyOf(dt),d)}
+function mondayOf(dt){var x=new Date(dt);var g=(x.getDay()+6)%7;x.setDate(x.getDate()-g);x.setHours(0,0,0,0);return x}
+
+/* ── состояние ── */
+var state={view:"day",date:new Date(),editing:null};
+var app=document.getElementById("app");
+
+function shift(n){state.date=new Date(state.date.getTime());state.date.setDate(state.date.getDate()+n);render()}
+function today(){state.date=new Date();render()}
+
+function render(){ state.view==="day"?renderDay():renderWeek(); }
+
+/* ── ДЕНЬ ── */
+function renderDay(){
+ var dt=state.date, d=loadDay(dt);
+ var blocks=(TEMPLATES[d.type]||TEMPLATES["Будний"]).map(function(b){
+   return {id:b[0],time:d.times[b[0]]||b[1],label:b[2],tag:b[3]};
+ }).sort(function(a,b){return toMin(a.time)-toMin(b.time)});
+ var doneN=blocks.filter(function(b){return d.done[b.id]}).length;
+ var chipN=CHIPS.filter(function(c){return d.chips[c.id]}).length;
+
+ var html=header()+tabs()+datebar();
+ html+='<div class="types">'+TYPES.map(function(t){
+   return '<button class="type'+(d.type===t?' on':'')+'" data-type="'+t+'">'+t+'</button>';
+ }).join("")+'</div>';
+
+ html+='<section class="card"><div class="chead"><h2>Баланс сегодня</h2><span class="count">'+chipN+'/'+CHIPS.length+'</span></div><div class="chips">';
+ CHIPS.forEach(function(c){
+   var on=!!d.chips[c.id];
+   html+='<button class="chip'+(on?' on':'')+'" data-chip="'+c.id+'"><span class="mk">'+(on?"◆":"◇")+'</span>'+c.label+(c.eo?'<span class="eo">· через день</span>':'')+'</button>';
+ });
+ html+='</div></section>';
+
+ html+='<section class="card"><div class="chead"><h2>Расписание</h2><span class="count">'+doneN+'/'+blocks.length+'</span></div><ul class="line">';
+ blocks.forEach(function(b){
+   var on=!!d.done[b.id], color=TAGS[b.tag]||"var(--muted)";
+   var timeEl=state.editing===b.id
+     ? '<input class="time-edit" data-tedit="'+b.id+'" value="'+b.time+'">'
+     : '<button class="time" data-time="'+b.id+'">'+b.time+'</button>';
+   html+='<li class="block'+(on?' done':'')+'"><button class="check" data-done="'+b.id+'">'+(on?"◆":"◇")+'</button>'+timeEl+
+     '<div class="body"><span class="label">'+b.label+'</span><span class="tag" style="color:'+color+';border-color:'+color+'">'+b.tag+'</span></div></li>';
+ });
+ html+='</ul></section>';
+
+ html+='<section class="card"><div class="chead"><h2>Как день</h2></div><div class="moods">'+
+   MOODS.map(function(m){return '<button class="mood'+(d.mood===m?' on':'')+'" data-mood="'+m+'">'+m+'</button>'}).join("")+'</div></section>';
+
+ html+='<section class="card"><div class="chead"><h2>Заметки</h2></div><textarea id="notes" placeholder="что хочется записать про день…">'+escapeHtml(d.notes)+'</textarea></section>';
+
+ html+='<p class="foot">Один защищённый принцип: утро без телефона, соцсети одним окном днём, вечер заканчивается чтением, а не скроллом.</p>';
+
+ app.innerHTML=html;
+ bindCommon();
+
+ app.querySelectorAll("[data-type]").forEach(function(el){el.onclick=function(){d.type=el.dataset.type;saveDay(dt,d);render()}});
+ app.querySelectorAll("[data-chip]").forEach(function(el){el.onclick=function(){var id=el.dataset.chip;d.chips[id]=!d.chips[id];saveDay(dt,d);render()}});
+ app.querySelectorAll("[data-done]").forEach(function(el){el.onclick=function(){var id=el.dataset.done;d.done[id]=!d.done[id];saveDay(dt,d);render()}});
+ app.querySelectorAll("[data-mood]").forEach(function(el){el.onclick=function(){var m=el.dataset.mood;d.mood=(d.mood===m?"":m);saveDay(dt,d);render()}});
+ app.querySelectorAll("[data-time]").forEach(function(el){el.onclick=function(){state.editing=el.dataset.time;render()}});
+ var te=app.querySelector("[data-tedit]");
+ if(te){ te.focus();
+   var commit=function(){var id=te.dataset.tedit;d.times[id]=(te.value.trim()||d.times[id]);state.editing=null;saveDay(dt,d);render()};
+   te.onblur=commit; te.onkeydown=function(e){if(e.key==="Enter")te.blur()};
+ }
+ var notes=app.querySelector("#notes");
+ if(notes){ notes.oninput=function(){d.notes=notes.value;saveDay(dt,d)}; }
+}
+
+/* ── НЕДЕЛЯ ── */
+function renderWeek(){
+ var mon=mondayOf(state.date);
+ var days=[]; for(var i=0;i<7;i++){var x=new Date(mon);x.setDate(mon.getDate()+i);days.push(x);}
+ var data=days.map(loadDayRaw); // null если день не трогали
+ var logged=data.filter(Boolean).length;
+
+ // агрегаты по чипам
+ var chipCounts={}; CHIPS.forEach(function(c){chipCounts[c.id]=0});
+ var schedDone=0, schedTotal=0, moodSum=0, moodN=0;
+ data.forEach(function(d,idx){
+   if(!d) return;
+   CHIPS.forEach(function(c){ if(d.chips&&d.chips[c.id]) chipCounts[c.id]++; });
+   var tmpl=TEMPLATES[d.type]||TEMPLATES["Будний"];
+   schedTotal+=tmpl.length;
+   schedDone+=tmpl.filter(function(b){return d.done&&d.done[b[0]]}).length;
+   var mi=MOODS.indexOf(d.mood); if(mi>=0){moodSum+=mi;moodN++;}
+ });
+ var schedPct=schedTotal?Math.round(schedDone/schedTotal*100):0;
+ var avgMood=moodN?MOODS[Math.round(moodSum/moodN)]:"—";
+
+ var end=new Date(mon);end.setDate(mon.getDate()+6);
+ var html=header()+tabs();
+ html+='<div class="datebar"><button class="nav" data-wk="-1">‹</button>'+
+   '<button class="date" data-thisweek>'+mon.getDate()+" "+MONTHS[mon.getMonth()]+" – "+end.getDate()+" "+MONTHS[end.getMonth()]+'</button>'+
+   '<button class="nav" data-wk="1">›</button></div>';
+
+ html+='<section class="card"><div class="summary">'+
+   box(schedPct+"%","расписание закрыто")+
+   box(logged+"/7","дней отмечено")+
+   box(avgMood,"среднее состояние")+
+   '</div></section>';
+
+ html+='<section class="card"><div class="chead"><h2>Сферы за неделю</h2></div>';
+ CHIPS.forEach(function(c){
+   var n=chipCounts[c.id];
+   var goal=c.eo?4:7;                       // прогулка через день ≈ 4 раза
+   var pct=Math.min(100,Math.round(n/goal*100));
+   var low=n<Math.ceil(goal*0.5);
+   html+='<div class="stat"><div class="row"><span>'+c.label+(c.eo?' <span class="eo">· цель 4</span>':'')+'</span><span class="n">'+n+'/'+goal+'</span></div>'+
+     '<div class="bar"><i class="'+(low?'low':'')+'" style="width:'+pct+'%"></i></div></div>';
+ });
+ html+='</section>';
+
+ html+='<p class="foot">Цель недели не 100% по всем сферам, а чтобы ни одна не упала в ноль. Тёплая полоса - норма, '+
+   '<span style="color:var(--terra)">оранжевая</span> - сфера, которую неделя задвинула.</p>';
+
+ app.innerHTML=html;
+ bindCommon();
+ app.querySelectorAll("[data-wk]").forEach(function(el){el.onclick=function(){shift(parseInt(el.dataset.wk)*7)}});
+ var tw=app.querySelector("[data-thisweek]"); if(tw) tw.onclick=today;
+}
+function loadDayRaw(dt){return store.get("planner:"+keyOf(dt));}
+function box(big,cap){return '<div class="box"><div class="big">'+big+'</div><div class="cap">'+cap+'</div></div>';}
+
+/* ── общие куски ── */
+function header(){return '<div class="brand"><span class="diamond">◆</span><span>День в балансе</span></div>';}
+function tabs(){
+ return '<div class="tabs"><button class="tab'+(state.view==="day"?' on':'')+'" data-view="day">День</button>'+
+   '<button class="tab'+(state.view==="week"?' on':'')+'" data-view="week">Неделя</button></div>';
+}
+function datebar(){
+ return '<div class="datebar"><button class="nav" data-shift="-1">‹</button>'+
+   '<button class="date" data-today>'+human(state.date)+'</button>'+
+   '<button class="nav" data-shift="1">›</button></div>';
+}
+function bindCommon(){
+ app.querySelectorAll("[data-view]").forEach(function(el){el.onclick=function(){state.view=el.dataset.view;state.editing=null;render()}});
+ app.querySelectorAll("[data-shift]").forEach(function(el){el.onclick=function(){shift(parseInt(el.dataset.shift))}});
+ var t=app.querySelector("[data-today]"); if(t) t.onclick=today;
+}
+function escapeHtml(s){return(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+
+render();
+
+</script>
+</body>
+</html>
